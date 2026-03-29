@@ -125,12 +125,5 @@ database/
 Store in Supabase Vault, reference in Edge Functions as `Deno.env.get('KEY')`:
 
 ```
-SUPABASE_URL=https://zlywncwuayyozrsyiylv.supabase.co
-SUPABASE_SERVICE_ROLE_KEY=<your service role key>
-NVIDIA_API_KEY=<your nvidia nim key>
-AGORA_APP_ID=4cf7f507b320429da656a6649fb635c9
-AGORA_APP_CERT=<your agora certificate>
-FIREBASE_PROJECT_ID=hiresheild-8d296
-SENDGRID_API_KEY=<your sendgrid key>
-ADMIN_PASSWORD_HASH=<bcrypt hash of admin password>
+
 ```
